@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add User</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #0F2854;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #1C4D8D;
+    color: white;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>Add Doctor / Pharmacist</h2>
+
+<form method="POST">
+
+    <input name="first_name" placeholder="First Name" required>
+    <input name="middle_name" placeholder="Middle Name" required>
+    <input name="last_name" placeholder="Last Name" required>
+
+    <input name="email" type="email" placeholder="Email" required>
+
+    <input name="phone" placeholder="Phone" required>
+    <input name="phone2" placeholder="Second Phone">
+
+    <select name="gender" required>
+        <option value="">Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+
+    <input type="date" name="birth_date" required>
+
+    <input name="password" type="password" placeholder="Password" required>
+
+    <select name="role" required>
+        <option value="doctor">Doctor</option>
+        <option value="pharmacist">Pharmacist</option>
+    </select>
+
+    <button type="submit">Add User</button>
+
+</form>
+</div>
+
+</body>
+</html>
